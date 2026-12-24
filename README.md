@@ -45,8 +45,6 @@ trying every role against the things it should not be able to do.
 | Infineo | yes | yes | | yes | yes | yes | | yes |
 | Plaitio | yes | yes | | | yes | yes | | |
 | American Senior Direct | yes | yes | | | yes | yes | | |
-| FairStack | yes | | | yes | | | | |
-| Mani AI | yes | | | | | | | |
 | Simform | | yes | yes | | | | yes | |
 | Cognizant | | | yes | | | | | |
 

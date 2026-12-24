@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" role="img" aria-label="Table of dots showing which tools were used on which project">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" width="880" height="350" role="img" aria-label="Table of dots showing which tools were used on which project">
 <title>Table of dots showing which tools were used on which project</title>
 <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}</style>
-<rect width="880" height="430" rx="12" fill="#161b22"/>
+<rect width="880" height="350" rx="12" fill="#161b22"/>
 <text x="40" y="40" font-size="16" font-weight="600" fill="#efefef" text-anchor="start">Which tools, on which project</text>
 <text x="40" y="61" font-size="12.5" font-weight="400" fill="#9c9c9c" text-anchor="start">A filled dot means I used that tool on that project</text>
 <text x="304.5" y="106" font-size="11.5" font-weight="600" fill="#efefef" text-anchor="middle">Playwright</text>
@@ -48,47 +48,25 @@
 <circle cx="742.5" cy="228" r="2" fill="#3a424d"/>
 <circle cx="815.5" cy="228" r="2" fill="#3a424d"/>
 <line x1="40" y1="248" x2="852" y2="248" stroke="#2b323b" stroke-width="1"/>
-<text x="40" y="266" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">FairStack</text>
-<text x="40" y="281" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="start">AI studio</text>
-<circle cx="304.5" cy="268" r="7" fill="#0aac23"/>
-<circle cx="377.5" cy="268" r="2" fill="#3a424d"/>
-<circle cx="450.5" cy="268" r="2" fill="#3a424d"/>
-<circle cx="523.5" cy="268" r="7" fill="#0aac23"/>
+<text x="40" y="266" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">Simform</text>
+<text x="40" y="281" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="start">Enterprise applications</text>
+<circle cx="304.5" cy="268" r="2" fill="#3a424d"/>
+<circle cx="377.5" cy="268" r="7" fill="#0aac23"/>
+<circle cx="450.5" cy="268" r="7" fill="#0aac23"/>
+<circle cx="523.5" cy="268" r="2" fill="#3a424d"/>
 <circle cx="596.5" cy="268" r="2" fill="#3a424d"/>
 <circle cx="669.5" cy="268" r="2" fill="#3a424d"/>
-<circle cx="742.5" cy="268" r="2" fill="#3a424d"/>
+<circle cx="742.5" cy="268" r="7" fill="#0aac23"/>
 <circle cx="815.5" cy="268" r="2" fill="#3a424d"/>
 <line x1="40" y1="288" x2="852" y2="288" stroke="#2b323b" stroke-width="1"/>
-<text x="40" y="306" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">Mani AI</text>
-<text x="40" y="321" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="start">AI videos and ads</text>
-<circle cx="304.5" cy="308" r="7" fill="#0aac23"/>
+<text x="40" y="306" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">Cognizant</text>
+<text x="40" y="321" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="start">Enterprise web applications</text>
+<circle cx="304.5" cy="308" r="2" fill="#3a424d"/>
 <circle cx="377.5" cy="308" r="2" fill="#3a424d"/>
-<circle cx="450.5" cy="308" r="2" fill="#3a424d"/>
+<circle cx="450.5" cy="308" r="7" fill="#0aac23"/>
 <circle cx="523.5" cy="308" r="2" fill="#3a424d"/>
 <circle cx="596.5" cy="308" r="2" fill="#3a424d"/>
 <circle cx="669.5" cy="308" r="2" fill="#3a424d"/>
 <circle cx="742.5" cy="308" r="2" fill="#3a424d"/>
 <circle cx="815.5" cy="308" r="2" fill="#3a424d"/>
-<line x1="40" y1="328" x2="852" y2="328" stroke="#2b323b" stroke-width="1"/>
-<text x="40" y="346" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">Simform</text>
-<text x="40" y="361" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="start">Enterprise applications</text>
-<circle cx="304.5" cy="348" r="2" fill="#3a424d"/>
-<circle cx="377.5" cy="348" r="7" fill="#0aac23"/>
-<circle cx="450.5" cy="348" r="7" fill="#0aac23"/>
-<circle cx="523.5" cy="348" r="2" fill="#3a424d"/>
-<circle cx="596.5" cy="348" r="2" fill="#3a424d"/>
-<circle cx="669.5" cy="348" r="2" fill="#3a424d"/>
-<circle cx="742.5" cy="348" r="7" fill="#0aac23"/>
-<circle cx="815.5" cy="348" r="2" fill="#3a424d"/>
-<line x1="40" y1="368" x2="852" y2="368" stroke="#2b323b" stroke-width="1"/>
-<text x="40" y="386" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">Cognizant</text>
-<text x="40" y="401" font-size="11.5" font-weight="400" fill="#9c9c9c" text-anchor="start">Enterprise web applications</text>
-<circle cx="304.5" cy="388" r="2" fill="#3a424d"/>
-<circle cx="377.5" cy="388" r="2" fill="#3a424d"/>
-<circle cx="450.5" cy="388" r="7" fill="#0aac23"/>
-<circle cx="523.5" cy="388" r="2" fill="#3a424d"/>
-<circle cx="596.5" cy="388" r="2" fill="#3a424d"/>
-<circle cx="669.5" cy="388" r="2" fill="#3a424d"/>
-<circle cx="742.5" cy="388" r="2" fill="#3a424d"/>
-<circle cx="815.5" cy="388" r="2" fill="#3a424d"/>
 </svg>
