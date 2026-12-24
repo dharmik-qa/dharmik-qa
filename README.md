@@ -80,4 +80,4 @@
   </picture>
 </p>
 
-<p align="center"><sub>Cognizant, January 2019 to June 2022. Simform, July 2022 to March 2024. Independent since February 2024. Brand icons from Simple Icons. Logos belong to their owners.</sub></p>
+<p align="center"><sub>Cognizant, January 2019 to June 2022. Simform, July 2022 to March 2024. Independent since February 2024. Icons: Simple Icons. Each logo is the property of its owner.</sub></p>
