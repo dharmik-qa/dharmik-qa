@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 364" width="880" height="364" role="img" aria-label="Six things I check that a script usually skips: The stored record; The second path; After it goes wrong; Bad input; Every role; The API on its own">
+<title>Six things I check that a script usually skips: The stored record; The second path; After it goes wrong; Bad input; Every role; The API on its own</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}</style>
+<rect width="880" height="364" rx="14" fill="#f8f7fd"/>
+<text x="32" y="42" font-size="17" font-weight="700" fill="#191919" text-anchor="start">What I check that a script usually skips</text>
+<text x="32" y="63" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">Six habits from 7+ years of testing by hand and with automation</text>
+<rect x="32.0" y="84" width="261.3" height="116" rx="10" fill="#ffffff" stroke="#e4e0f5"/>
+<text x="50.0" y="118" font-size="20" font-weight="700" fill="#6a4ce2" text-anchor="start">01</text>
+<text x="86.0" y="117" font-size="14" font-weight="700" fill="#191919" text-anchor="start">The stored record</text>
+<text x="50.0" y="148" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Not the success message. I read back</text>
+<text x="50.0" y="166" font-size="12" font-weight="400" fill="#666666" text-anchor="start">what was actually saved.</text>
+<rect x="309.3" y="84" width="261.3" height="116" rx="10" fill="#ffffff" stroke="#e4e0f5"/>
+<text x="327.3333333333333" y="118" font-size="20" font-weight="700" fill="#6a4ce2" text-anchor="start">02</text>
+<text x="363.3333333333333" y="117" font-size="14" font-weight="700" fill="#191919" text-anchor="start">The second path</text>
+<text x="327.3333333333333" y="148" font-size="12" font-weight="400" fill="#666666" text-anchor="start">An export or a bulk action, where a</text>
+<text x="327.3333333333333" y="166" font-size="12" font-weight="400" fill="#666666" text-anchor="start">missing permission check tends to sit.</text>
+<rect x="586.7" y="84" width="261.3" height="116" rx="10" fill="#ffffff" stroke="#e4e0f5"/>
+<text x="604.6666666666666" y="118" font-size="20" font-weight="700" fill="#6a4ce2" text-anchor="start">03</text>
+<text x="640.6666666666666" y="117" font-size="14" font-weight="700" fill="#191919" text-anchor="start">After it goes wrong</text>
+<text x="604.6666666666666" y="148" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Back, refresh, retry, a second tab.</text>
+<text x="604.6666666666666" y="166" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Scripted cases rarely go there.</text>
+<rect x="32.0" y="216" width="261.3" height="116" rx="10" fill="#ffffff" stroke="#e4e0f5"/>
+<text x="50.0" y="250" font-size="20" font-weight="700" fill="#6a4ce2" text-anchor="start">04</text>
+<text x="86.0" y="249" font-size="14" font-weight="700" fill="#191919" text-anchor="start">Bad input</text>
+<text x="50.0" y="280" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Invalid and incomplete values, the ones</text>
+<text x="50.0" y="298" font-size="12" font-weight="400" fill="#666666" text-anchor="start">a developer does not type in.</text>
+<rect x="309.3" y="216" width="261.3" height="116" rx="10" fill="#ffffff" stroke="#e4e0f5"/>
+<text x="327.3333333333333" y="250" font-size="20" font-weight="700" fill="#6a4ce2" text-anchor="start">05</text>
+<text x="363.3333333333333" y="249" font-size="14" font-weight="700" fill="#191919" text-anchor="start">Every role</text>
+<text x="327.3333333333333" y="280" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Each role against each action,</text>
+<text x="327.3333333333333" y="298" font-size="12" font-weight="400" fill="#666666" text-anchor="start">compared side by side.</text>
+<rect x="586.7" y="216" width="261.3" height="116" rx="10" fill="#ffffff" stroke="#e4e0f5"/>
+<text x="604.6666666666666" y="250" font-size="20" font-weight="700" fill="#6a4ce2" text-anchor="start">06</text>
+<text x="640.6666666666666" y="249" font-size="14" font-weight="700" fill="#191919" text-anchor="start">The API on its own</text>
+<text x="604.6666666666666" y="280" font-size="12" font-weight="400" fill="#666666" text-anchor="start">So a backend failure is not logged</text>
+<text x="604.6666666666666" y="298" font-size="12" font-weight="400" fill="#666666" text-anchor="start">as an interface bug.</text>
+</svg>

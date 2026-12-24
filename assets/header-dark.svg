@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" width="880" height="236" role="img" aria-label="Dharmik L., Senior QA Engineer. I don&#x27;t approve a workflow because a success message appeared.">
+<title>Dharmik L., Senior QA Engineer. I don&#x27;t approve a workflow because a success message appeared.</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}@media (prefers-reduced-motion: no-preference){.p{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}}</style>
+<rect width="880" height="236" rx="14" fill="#15131f"/>
+<rect x="0" y="34" width="5" height="168" rx="2.5" fill="#9887ef"/>
+<text x="44" y="62" font-size="12" font-weight="700" fill="#9887ef" text-anchor="start" letter-spacing="2.2">DHARMIK L.   /   SENIOR QA ENGINEER</text>
+<text x="44" y="110" font-size="29" font-weight="700" fill="#efefef" text-anchor="start" letter-spacing="-0.4">I don&#x27;t approve a workflow because</text>
+<text x="44" y="147" font-size="29" font-weight="700" fill="#efefef" text-anchor="start" letter-spacing="-0.4">a success message appeared.</text>
+<text x="44" y="184" font-size="14.5" font-weight="400" fill="#9c9c9c" text-anchor="start">I check what was saved, who else can reach it,</text>
+<text x="44" y="205" font-size="14.5" font-weight="400" fill="#9c9c9c" text-anchor="start">and what happens after it fails.</text>
+<rect x="640" y="50" width="22" height="22" rx="6" fill="#262240" stroke="#9887ef" stroke-width="1.5"/>
+<path d="M645 61 l4.5 5 l8 -9.5" fill="none" stroke="#9887ef" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="676" y="66" font-size="13" font-weight="600" fill="#efefef" text-anchor="start">Saved record matches</text>
+<rect x="640" y="90" width="22" height="22" rx="6" fill="#262240" stroke="#9887ef" stroke-width="1.5"/>
+<path d="M645 101 l4.5 5 l8 -9.5" fill="none" stroke="#9887ef" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="676" y="106" font-size="13" font-weight="600" fill="#efefef" text-anchor="start">Other roles are blocked</text>
+<rect x="640" y="130" width="22" height="22" rx="6" fill="#262240" stroke="#9887ef" stroke-width="1.5"/>
+<path d="M645 141 l4.5 5 l8 -9.5" fill="none" stroke="#9887ef" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="676" y="146" font-size="13" font-weight="600" fill="#efefef" text-anchor="start">Survives a retry</text>
+<rect class="p" x="640" y="170" width="22" height="22" rx="6" fill="none" stroke="#9887ef" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="676" y="186" font-size="13" font-weight="400" fill="#9c9c9c" text-anchor="start">Ready to sign off</text>
+</svg>
