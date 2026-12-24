@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 216" width="880" height="216" role="img" aria-label="Every release ends in one of three answers. READY: The checks ran and the evidence supports shipping. NOT READY: Something failed, and the report shows where. INSUFFICIENT EVIDENCE: Not enough was checked, so it does not guess.">
+<title>Every release ends in one of three answers. READY: The checks ran and the evidence supports shipping. NOT READY: Something failed, and the report shows where. INSUFFICIENT EVIDENCE: Not enough was checked, so it does not guess.</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}</style>
+<rect width="880" height="216" rx="14" fill="#f8f7fd"/>
+<text x="32" y="42" font-size="17" font-weight="700" fill="#191919" text-anchor="start">Every release ends in one of three answers</text>
+<text x="32" y="63" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">What was tested, what failed, what is still untested, and whether I would ship</text>
+<rect x="32.0" y="84" width="261.3" height="104" rx="10" fill="#ffffff" stroke="#e4e0f5"/>
+<circle cx="65.0" cy="117" r="15" fill="#ece8fb"/>
+<path transform="translate(56.0 108.0) scale(0.750)" d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#6a4ce2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90.0" y="122" font-size="13" font-weight="700" fill="#191919" text-anchor="start" letter-spacing="0.4">READY</text>
+<text x="50.0" y="152" font-size="12" font-weight="400" fill="#666666" text-anchor="start">The checks ran and the evidence</text>
+<text x="50.0" y="169" font-size="12" font-weight="400" fill="#666666" text-anchor="start">supports shipping.</text>
+<rect x="309.3" y="84" width="261.3" height="104" rx="10" fill="#ffffff" stroke="#e4e0f5"/>
+<circle cx="342.3" cy="117" r="15" fill="#ece8fb"/>
+<path transform="translate(333.3 108.0) scale(0.750)" d="M6.5 6.5l11 11 M17.5 6.5l-11 11" fill="none" stroke="#6a4ce2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="367.3" y="122" font-size="13" font-weight="700" fill="#191919" text-anchor="start" letter-spacing="0.4">NOT READY</text>
+<text x="327.3" y="152" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Something failed, and the report</text>
+<text x="327.3" y="169" font-size="12" font-weight="400" fill="#666666" text-anchor="start">shows where.</text>
+<rect x="586.7" y="84" width="261.3" height="104" rx="10" fill="#ffffff" stroke="#e4e0f5"/>
+<circle cx="619.7" cy="117" r="15" fill="#ece8fb"/>
+<path transform="translate(610.7 108.0) scale(0.750)" d="M9 9.2a3 3 0 1 1 4.6 2.5c-.9.6-1.6 1.2-1.6 2.5 M12 17.6v.4" fill="none" stroke="#6a4ce2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="644.7" y="122" font-size="13" font-weight="700" fill="#191919" text-anchor="start" letter-spacing="0.4">INSUFFICIENT EVIDENCE</text>
+<text x="604.7" y="152" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Not enough was checked, so it does</text>
+<text x="604.7" y="169" font-size="12" font-weight="400" fill="#666666" text-anchor="start">not guess.</text>
+</svg>

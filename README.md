@@ -5,32 +5,19 @@
   </picture>
 </p>
 
-I'm Dharmik, a senior QA engineer. I test by hand and with automation, in the browser, at the API
-and on the phone. A list of job titles says little about how someone tests, so this page shows the
-method first and the history last.
-
-## What I look at before I call something tested
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
+    <img src="assets/toolkit-light.svg" width="100%" alt="What I work with. Test automation: Playwright, Cypress, Selenium, Cucumber, TypeScript, JavaScript, Java, Python. API and mobile: Postman, REST Assured, GraphQL, Appium, BrowserStack. CI, load and security: Jenkins, GitHub Actions, JMeter, Burp Suite. Planning and tracking: ClickUp, Asana, Jira, Miro, Linear, TestRail. Agentic AI and architecture: Claude, MCP, multi-agent orchestration, microfrontend architecture.">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/habits-dark.svg">
-    <img src="assets/habits-light.svg" width="100%" alt="Six habits: the stored record, the second path, after it goes wrong, bad input, every role, the API on its own. Each one is written out below.">
+    <img src="assets/habits-light.svg" width="100%" alt="What I check that a script usually skips. 1, the stored record: not the success message, I read back what was actually saved. 2, the second path: an export or a bulk action, where a missing permission check tends to sit. 3, after it goes wrong: back, refresh, retry, a second tab. 4, bad input: invalid and incomplete values. 5, every role: each role against each action, compared side by side. 6, the API on its own: so a backend failure is not logged as an interface bug.">
   </picture>
 </p>
-
-<details>
-<summary>The six habits as text</summary>
-
-1. **The stored record.** I read back what was saved and compare it with what was entered. The message on the screen is not the evidence.
-2. **The second path.** When an action is protected, I look for the other way to reach it, such as an export or a bulk action. That is where a permission check tends to be missing.
-3. **After it goes wrong.** Part of every exploratory session goes on what a user does next: back button, refresh, retry, a second tab.
-4. **Bad input.** Invalid and incomplete values, the cases a developer does not type in when checking their own form.
-5. **Every role.** Each user role against each action, compared side by side.
-6. **The API on its own.** API tests stay apart from the browser tests, so a failure lands on the right side before anyone spends time on it.
-
-</details>
-
-## How I cover a module
 
 <p align="center">
   <picture>
@@ -39,35 +26,33 @@ method first and the history last.
   </picture>
 </p>
 
-My [testcase-generator](https://github.com/dharmik-qa/testcase-generator) writes the first draft of
-this. It crawls a staging site as each user role and writes cases in these six directions for every
-module, from the pages it actually found. The output is a draft for a person to review.
-
-## What you get at the end of a release
-
-The same short report every time. It says what was tested, what failed, what is still untested, and
-whether I would recommend deploying. My [release-gate-qa](https://github.com/dharmik-qa/release-gate-qa)
-project turns that into one of three answers:
-
-| Answer | When |
-| --- | --- |
-| **READY** | The checks ran and the evidence supports shipping |
-| **NOT READY** | Something failed, and the report shows what and where |
-| **INSUFFICIENT EVIDENCE** | Not enough was checked to say either way, so it does not guess |
-
-It runs against staging only. Unknown hosts are denied and production writes are refused in code.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/verdict-dark.svg">
+    <img src="assets/verdict-light.svg" width="100%" alt="Every release ends in one of three answers. Ready: the checks ran and the evidence supports shipping. Not ready: something failed, and the report shows where. Insufficient evidence: not enough was checked, so it does not guess.">
+  </picture>
+</p>
 
 ## Open the code
 
-Client code is private. These three are my own, built to show how I put a suite together.
-
-| Repository | Open it if you want to see | Build |
+| Repository | It shows | Build |
 | --- | --- | --- |
-| [release-gate-qa](https://github.com/dharmik-qa/release-gate-qa) | How a release decision is reached from evidence | [![qa](https://github.com/dharmik-qa/release-gate-qa/actions/workflows/qa.yml/badge.svg)](https://github.com/dharmik-qa/release-gate-qa/actions/workflows/qa.yml) |
-| [testcase-generator](https://github.com/dharmik-qa/testcase-generator) | Test cases written from a crawl of the real pages, per user role | |
-| [qa-automation-framework](https://github.com/dharmik-qa/qa-automation-framework) | Web, API and mobile automation in one project, with drivers for iPhone and Android and one saved sign-in per role | [![tests](https://github.com/dharmik-qa/qa-automation-framework/actions/workflows/tests.yml/badge.svg)](https://github.com/dharmik-qa/qa-automation-framework/actions/workflows/tests.yml) |
+| [release-gate-qa](https://github.com/dharmik-qa/release-gate-qa) | A release decision reached from evidence | [![qa](https://github.com/dharmik-qa/release-gate-qa/actions/workflows/qa.yml/badge.svg)](https://github.com/dharmik-qa/release-gate-qa/actions/workflows/qa.yml) |
+| [testcase-generator](https://github.com/dharmik-qa/testcase-generator) | Test cases written from a crawl of the real pages, in the six directions | |
+| [qa-automation-framework](https://github.com/dharmik-qa/qa-automation-framework) | Web, API and mobile automation in one project | [![tests](https://github.com/dharmik-qa/qa-automation-framework/actions/workflows/tests.yml/badge.svg)](https://github.com/dharmik-qa/qa-automation-framework/actions/workflows/tests.yml) |
 
-## Where I have done this
+## Where I have used it
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/matrix-dark.svg">
+    <img src="assets/matrix-light.svg" width="100%" alt="Which tools I used on which project, drawn as a table of dots. The same information is in the tables below.">
+  </picture>
+</p>
+
+<details>
+<summary>What I did on each one</summary>
+<br>
 
 | Product | Domain | My part |
 | --- | --- | --- |
@@ -77,19 +62,6 @@ Client code is private. These three are my own, built to show how I put a suite 
 | [FairStack](https://fairstack.ai/) | AI studio | Tested the generation workflows for images, video, voice and music on the web app |
 | Simform | Enterprise applications | Led QA for dashboards, admin panels with several user roles and the microservices behind them |
 | Cognizant | Enterprise web applications | Test cases from user stories, smoke and regression cycles on every build, Selenium scripts for the repeat checks |
-
-On the client projects I built the frameworks from scratch. Moving the repeat manual checks into
-regression suites cut release validation time by 60 to 70%.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/matrix-dark.svg">
-    <img src="assets/matrix-light.svg" width="100%" alt="Which tools I used on which project, drawn as a table of dots. The same information is in the table below.">
-  </picture>
-</p>
-
-<details>
-<summary>The dots as a table</summary>
 
 | Project | Playwright | Cypress | Selenium | Cucumber, Gherkin | REST Assured | BrowserStack | Jenkins | TestRail |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -101,20 +73,11 @@ regression suites cut release validation time by 60 to 70%.
 
 </details>
 
-## Tools
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/facts-dark.svg">
+    <img src="assets/facts-light.svg" width="100%" alt="7+ years in QA. 60 to 70% less release validation time. 100% Job Success on Upwork. 2,787 hours on Upwork.">
+  </picture>
+</p>
 
-| For | I use |
-| --- | --- |
-| Browser automation | Playwright with TypeScript, Cypress, Selenium WebDriver with Java |
-| Behaviour-driven | Cucumber and Gherkin |
-| API | REST Assured, Postman, GraphQL checks |
-| Mobile | Appium, BrowserStack on iOS and Android |
-| CI/CD | Jenkins, GitHub Actions |
-| Cases and defects | TestRail, Jira, Linear |
-| Performance and security | JMeter, Burp Suite |
-| Languages | TypeScript, JavaScript, Java, Python |
-
-## Background
-
-Cognizant from January 2019 to June 2022, then Simform until March 2024, where I led QA. Independent
-since February 2024. On Upwork I'm Top Rated Plus, with a 100% Job Success score over 2,787 hours.
+<p align="center"><sub>Cognizant, January 2019 to June 2022. Simform, July 2022 to March 2024. Independent since February 2024. Brand icons from Simple Icons. Logos belong to their owners.</sub></p>
